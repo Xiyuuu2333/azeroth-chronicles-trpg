@@ -1,0 +1,20 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+~$*
+
+# IDE / Cache
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+node_modules/
+
+# Internal AI collaboration & local workflow notes (kept local only)
+AGENTS.md
+TASKS.md
+CHANGELOG.md
